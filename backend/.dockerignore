@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+output.txt
+trained_model/checkpoint-*/

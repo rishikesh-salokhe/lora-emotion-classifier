@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# training leftovers (not needed to run; large)
+backend/trained_model/checkpoint-*/
+backend/output.txt
+
+# frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+.vscode/
