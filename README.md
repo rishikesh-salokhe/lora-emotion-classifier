@@ -2,7 +2,7 @@
 
 Type a sentence and the app tells you which of six emotions it expresses (sadness, joy, love, anger, fear, surprise), with a confidence bar for each. The model is **DistilBERT fine-tuned with LoRA**: instead of updating all of DistilBERT's weights, only small low-rank adapter matrices (plus the classification head) are trained, so the saved adapter is about 3 MB.
 
-**Live demo:** _coming soon_
+**Live demo:** [lora-emotion-classifier.vercel.app](https://lora-emotion-classifier.vercel.app) — an access code is required (available on request). The backend runs on Google Cloud Run and sleeps when idle, so the first request can be slow while the model loads.
 
 ## How it works
 
